@@ -6,28 +6,34 @@ By participating in several DHHS/NIH funded projects (eMERGE, SHARPn, PGRN, NCBO
 
 # Phase 1
 ## Aim 1
-To create a standards-based information model for representing phenotyping algorithms.
+**To create a standards-based information model for representing phenotyping algorithms.**
+
 We will investigate and adapt, where necessary, the Quality Data Model (QDM) from the National Quality Forum (NQF) for the modeling and representation of phenotyping algorithms. Expressed using HL7 Health Quality Measure Format (HQMF), the QDM provides the syntax, grammar and a set of basic logical and temporal operators to unambiguously articulate phenotype definition criteria. Consulting with a panel of clinical phenotyping experts, we will identify phenotypes of interest and implement them using QDM. We will propose extensions to QDM as necessary, relying upon existing standards whenever possible.
 
 ## Aim 2
-To create an open-access repository and infrastructure for authoring, sharing and accessing computable, standardized phenotyping algorithms.
+**To create an open-access repository and infrastructure for authoring, sharing and accessing computable, standardized phenotyping algorithms.**
+
 We will leverage and extend the open-access, community-based PheKB (Phenotype Knowledgebase) collaborative platform, developed within the eMERGE consortium, to author, validate and share QDM-based phenotyping algorithms. This platform will be a national resource for the creation, demonstration, evaluation and evolution of phenotyping algorithms and associated tools for enabling clinical and translational research. For authoring algorithms, we will leverage NQF’s webbased Measure Authoring Tool (MAT), which will be extended for phenotyping algorithm development, providing a user-friendly way of generating documents in the QDM-based specification developed in Aim 1. In collaboration with eMERGE, SHARPn, PGRN and i2b2 investigators, we will invite and support other organizations that also wish to utilize and evaluate this tool.
 
 ## Aim 3
-To develop informatics methods and tools for translating phenotyping algorithmic criteria into EHR-based executable queries.
+**To develop informatics methods and tools for translating phenotyping algorithmic criteria into EHR-based executable queries.**
+
 We will develop tools and resources for automatic translation of QDM-based phenotyping algorithms into executable code and scripts that can be implemented on existing EHR data. In particular, we will investigate open-source data analytics and business logic platform--JBoss® Drools business rules management system—for this task by mapping formal representations of algorithms to executable code. Our objective will be to develop and evaluate automated mappings from all algorithms defined in Aim 1 to heterogeneous EHR systems at Mayo Clinic, Northwestern, and Vanderbilt. We will also engage other academic medical centers and CTSA sites, and provide implementation support for those who wish to conduct evaluations of the phenotype algorithm authoring and execution platform.
 
 # Phase 2
 ## Aim 1
-To harden PhEMA by supporting computable phenotype execution using OMOP CDM, PCORnet CDM and FHIR.
+**To harden PhEMA by supporting computable phenotype execution using OMOP CDM, PCORnet CDM and FHIR.**
+
 We will develop new methods for expanding PhEMA phenotype execution capabilities by supporting OMOP CDM, PCORnet CDM and FHIR. We will implement RESTful services that automatically transform QDM-based phenotype definitions into executable queries conformant with these data models. We will benchmark query performance and run-time execution for multiple eMERGE and PCORnet phenotypes.
 
 ## Aim 2
-To extend PhEMA by creating a standards-based information model for representing deep phenotypes.
+**To extend PhEMA by creating a standards-based information model for representing deep phenotypes.**
+
 We will implement extensions to QDM for modeling natural language processing (NLP) logic for extracting high-resolution phenotypes from clinical narratives. This will include, but be not limited to, note section identification, concept extraction, conceptual modifier identification, and relation extraction. We will convene a panel of phenotyping experts to arrive at a consensus set of extensions, use them to define and identify deep phenotypes of interest across multiple EHR systems, and validate our results.
 
 ## Aim 3
-To scale PhEMA by implementing deep learning methods for computational phenotyping.
+**To scale PhEMA by implementing deep learning methods for computational phenotyping.**
+
 We will develop methods for unbiased, data-driven phenotype discovery by investigating advanced deep learning techniques. We will compare the performance of such computational approaches with gold-standard expert designated rule-based phenotyping algorithms developed across eMERGE and PCORnet, and incorporate deep learning capabilities for phenotype algorithm authoring and execution in PhEMA.
 
 
